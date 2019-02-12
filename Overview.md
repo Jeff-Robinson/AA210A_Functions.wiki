@@ -1,5 +1,3 @@
-# Overview
-
 AA210A_Functions.jl is a Julia module created to make many common compressible flow calculations less tedious and more reliable to type in. Below is a list of included functions. The 'meta' functions `NormShock`, `FindMach`, `OblShock`, and `aratio` consolidate other functions under one, or a few methods.
 
 
